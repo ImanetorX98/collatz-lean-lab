@@ -140,7 +140,7 @@ Lemma~\ref{lem:key} uses only the minimum of the odd terms. Any bound $h\ge c\,n
 
 Lemmas~\ref{lem:lower} and~\ref{lem:key}, and the derivation of $3^q<2^j$ together with $2^jn^q\le(3n+1)^q$ for a CST counterexample, are formalized in Lean~4 with Mathlib. The theorems are \texttt{iterate\_lower}, \texttt{key\_inequality} and \texttt{cst\_counterexample\_bound}. They contain no \texttt{sorry} and depend only on the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The certificate of Lemma~\ref{lem:cert} is produced by a short Python script. Theorem~\ref{thm:RT} and the computations it relies on are not formalized.
 
-\paragraph{Acknowledgements.} The computations, the Lean formalization and the literature search were carried out with the assistance of AI models (Claude, Anthropic). An independent audit of the formal statements and of the certificate was performed with Codex (OpenAI). Responsibility for the content rests with the author.
+\paragraph{Acknowledgements.} The computations, the Lean formalization and the literature search were carried out with the assistance of AI models (Claude, Anthropic). An independent audit of the formal statements and of the certificate was performed with Codex (OpenAI). Responsibility for the content rests with the author. Code, Lean sources and the certificate script are available at \url{https://github.com/ImanetorX98/collatz-lean-lab}.
 
 \begin{thebibliography}{9}
 \bibitem{Barina} D.~Bařina, Improved verification limit for the convergence of the Collatz conjecture, \emph{J.~Supercomput.} \textbf{81} (2025), 810.

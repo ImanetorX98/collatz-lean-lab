@@ -53,7 +53,7 @@ Per il lemma di Farey, ogni frazione strettamente compresa tra due frazioni vici
 - `key_inequality`: se \(T^i(n)\ge n\) per ogni \(i\le j\), allora \(2^j n^q\le(3n+1)^q\);
 - `cst_counterexample_bound`: un controesempio con \(\tau(n)=j\) soddisfa \(3^q<2^j\) e \(2^jn^q\le(3n+1)^q\), cioè \(\log_23<j/q\le\log_2(3+1/n)\).
 
-Restano fuori dalla formalizzazione: il Corollario 5.4 di Rozier–Terracol, che usa dati numerici esterni, e il certificato di Farey, verificato al computer ma non in Lean. Per portarlo in Lean servirebbero limiti certificati su \(\log_23\) a circa 25 cifre.
+**Aggiornamento del 31 dicembre 2026.** Anche il certificato di Farey è in Lean ([CSTThreshold.lean](../lean/CollatzLean/CSTThreshold.lean)): limiti razionali su \(\log2\) e \(\log\frac32\) a 22 cifre dalla serie di Mathlib (75 e 48 termini), `two_pow_a_lt`, `pow_c_gt`, lemma di Farey sugli interi, `cst_threshold` e `cst_of_small_tau`. Resta fuori solo il Corollario 5.4 di Rozier–Terracol, che entra come ipotesi esplicita. Assiomi: solo `propext`, `Classical.choice`, `Quot.sound`.
 
 ## Come migliorare: analisi
 

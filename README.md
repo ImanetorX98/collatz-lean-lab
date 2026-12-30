@@ -16,7 +16,9 @@ The proof combines three ingredients:
 
 1. Rozier–Terracol's verification up to `2.8·10^19`.
 2. An elementary inequality: if `T^i(n) ≥ n` for all `i ≤ j`, then `2^j n^q ≤ (3n+1)^q`. It is formalized in Lean (`key_inequality`).
-3. A Farey-neighbour certificate for `log₂ 3`, checked with interval arithmetic (`lab/cst_soglia.py`).
+3. A Farey-neighbour certificate for `log₂ 3`, found with interval arithmetic (`lab/cst_soglia.py`) and verified in Lean.
+
+The whole deduction is formalized in Lean (`CSTThreshold.lean`): `cst_threshold` proves that a counterexample with `n ≥ 2.8·10^19` has `τ(n) ≥ 10 439 860 591`, and `cst_of_small_tau` proves the theorem above, taking Rozier–Terracol's verification as an explicit hypothesis. Only that external computation is not formalized.
 
 A conditional extension gives `τ(n) ≥ 114 208 327 604` if every `n < 2^71` has stopping time below `10^10`.
 
@@ -33,6 +35,7 @@ All files build with Lean 4 + Mathlib, contain no `sorry`, and depend only on th
 | `Merge.lean` | Minimal-counterexample criterion via orbit merges `T^[i] n = T^[j] m`; steps on affine forms `a·q + b`; `class_certified` (a certificate excludes a whole residue class). |
 | `Sieves.lean` | Hercher 2023, Lemmas 8 and 9; Angeltveit 2026, Lemmas 2.6–2.8; soundness of the mod-9 preimage, path-merging and odd-even-even sieves. |
 | `CST.lean` | `iterate_lower`, `key_inequality`, `cst_counterexample_bound`. |
+| `CSTThreshold.lean` | Farey lemma; `2^9809721694 < 3^6189245291` and the upper certificate, via 22-digit bounds on `log 2` and `log(3/2)` from Mathlib's series; `cst_threshold`, `cst_of_small_tau`. |
 
 ```sh
 cd lean

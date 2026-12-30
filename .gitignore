@@ -1,0 +1,19 @@
+# Ambiente e build
+.venv/
+__pycache__/
+*.pyc
+lean/.lake/
+lab/verify
+lean_setup.log
+.DS_Store
+
+# LaTeX (il PDF della nota invece è incluso)
+nota/*.aux
+nota/*.log
+nota/*.out
+nota/*.fls
+nota/*.fdb_latexmk
+nota/*.synctex.gz
+
+# PDF delle fonti: non ridistribuibili, vedi Fonti/README.md
+Fonti/*.pdf

@@ -18,7 +18,7 @@ The proof combines three ingredients:
 2. An elementary inequality: if `T^i(n) ≥ n` for all `i ≤ j`, then `2^j n^q ≤ (3n+1)^q`. It is formalized in Lean (`key_inequality`).
 3. A Farey-neighbour certificate for `log₂ 3`, found with interval arithmetic (`lab/cst_soglia.py`) and verified in Lean.
 
-The whole deduction is formalized in Lean (`CSTThreshold.lean`): `cst_threshold` proves that a counterexample with `n ≥ 2.8·10^19` has `τ(n) ≥ 10 439 860 591`, and `cst_of_small_tau` proves the theorem above, taking Rozier–Terracol's verification as an explicit hypothesis. Only that external computation is not formalized.
+The whole deduction is formalized in Lean (`CSTThreshold.lean`): `cst_threshold` proves that a counterexample with `n ≥ 2.8·10^19` has `τ(n) ≥ 10 439 860 591`, and `cst_of_small_tau` proves the theorem above, taking Rozier–Terracol's verification as an explicit hypothesis. Only that external computation is not formalized. The conditional extension to `114 208 327 604` below is not formalized either.
 
 A conditional extension gives `τ(n) ≥ 114 208 327 604` if every `n < 2^71` has stopping time below `10^10`.
 

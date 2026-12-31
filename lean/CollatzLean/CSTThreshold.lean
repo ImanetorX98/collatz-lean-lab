@@ -189,8 +189,9 @@ theorem cst_threshold {n j : ℕ} (hn : 28000000000000000000 ≤ n)
     (d := 397573379) (by norm_num) L U
   omega
 
-/-- **Corollario.** Assumendo il Corollario 5.4 di Rozier–Terracol (la CST vale per
-`2 ≤ m < 2.8·10^19`), la CST vale per ogni `n ≥ 2` con `τ(n) < 10 439 860 591`. -/
+/-- **Corollario.** Assumendo una forma ristretta del Corollario 5.4 di Rozier–Terracol
+(che vale per `2 ≤ m ≤ 2.8·10^19`; qui si chiede solo `2 ≤ m < 2.8·10^19`, perché l'estremo
+è coperto da `cst_threshold`), la CST vale per ogni `n ≥ 2` con `τ(n) < 10 439 860 591`. -/
 theorem cst_of_small_tau
     (hRT : ∀ m j, 2 ≤ m → m < 28000000000000000000 →
       (∀ i < j, 2 ^ i ≤ 3 ^ oddCount i m) → 3 ^ oddCount j m < 2 ^ j → T^[j] m < m)
